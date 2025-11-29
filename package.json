@@ -1,0 +1,30 @@
+{
+  "name": "projeto-alunos",
+  "version": "1.0.0",
+  "description": "API de alunos com testes usando Vitest",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage"
+  },
+  "keywords": [
+    "express",
+    "prisma",
+    "vitest",
+    "testes"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^5.7.0",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^1.6.1",
+    "prisma": "^5.7.0",
+    "supertest": "^6.3.3",
+    "vitest": "^1.0.4"
+  }
+}

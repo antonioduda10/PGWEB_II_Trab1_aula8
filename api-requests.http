@@ -1,0 +1,44 @@
+### Cadastrar um aluno
+POST http://localhost:3000/api/alunos
+Content-Type: application/json
+
+{
+  "nome": "João Silva",
+  "matricula": "2023001",
+  "email": "joao@email.com",
+  "curso": "Engenharia de Software"
+}
+
+### Cadastrar outro aluno
+POST http://localhost:3000/api/alunos
+Content-Type: application/json
+
+{
+  "nome": "Maria Santos",
+  "matricula": "2023002",
+  "email": "maria@email.com",
+  "curso": "Ciência da Computação"
+}
+
+### Listar todos os alunos
+GET http://localhost:3000/api/alunos
+
+### Buscar aluno por ID (substitua :id pelo ID real)
+GET http://localhost:3000/api/alunos/1
+
+### Buscar outro aluno
+GET http://localhost:3000/api/alunos/2
+
+### Atualizar aluno (substitua :id pelo ID real)
+PUT http://localhost:3000/api/alunos/1
+Content-Type: application/json
+
+{
+  "nome": "João Silva Atualizado",
+  "matricula": "2023001",
+  "email": "joao.novo@email.com",
+  "curso": "Engenharia de Software"
+}
+
+### Deletar aluno (substitua :id pelo ID real)
+DELETE http://localhost:3000/api/alunos/1
